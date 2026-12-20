@@ -1,0 +1,681 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101827">
+    <meta name="description" content="Read the Privacy Policy of Rivorion Technologies. Learn how we collect, use, protect and manage information across our website and digital products.">
+    <title>Privacy Policy | Rivorion Technologies</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f6f8fc;
+            color: #263247;
+            line-height: 1.75;
+        }
+
+        a {
+            color: #3478db;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .navbar {
+            background: #101827;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand {
+            color: #ffffff;
+            font-size: 23px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+        }
+
+        .brand span {
+            color: #65a8ff;
+        }
+
+        .nav-link {
+            color: #d4deec;
+            font-size: 14px;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #101827, #1b3456);
+            color: white;
+            padding: 75px 20px 85px;
+            text-align: center;
+        }
+
+        .hero-label {
+            display: inline-block;
+            background: rgba(101, 168, 255, 0.15);
+            border: 1px solid rgba(101, 168, 255, 0.3);
+            color: #91c3ff;
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 48px);
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+
+        .hero p {
+            color: #c2cede;
+            max-width: 650px;
+            margin: auto;
+            font-size: 15px;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: -35px auto 60px;
+            padding: 0 20px;
+            position: relative;
+        }
+
+        .policy-card {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 45px 50px;
+            box-shadow: 0 10px 40px rgba(23, 42, 69, 0.07);
+        }
+
+        .updated {
+            display: inline-block;
+            background: #edf4ff;
+            color: #3478db;
+            padding: 8px 15px;
+            border-radius: 7px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .intro {
+            color: #536176;
+            font-size: 15px;
+            margin-bottom: 30px;
+        }
+
+        .toc {
+            background: #f7f9fd;
+            border: 1px solid #e6ebf3;
+            padding: 25px 28px;
+            border-radius: 12px;
+            margin-bottom: 35px;
+        }
+
+        .toc h2 {
+            font-size: 17px;
+            color: #17243a;
+            margin-bottom: 12px;
+        }
+
+        .toc ul {
+            padding-left: 20px;
+        }
+
+        .toc li {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+
+        section {
+            margin-bottom: 32px;
+            scroll-margin-top: 25px;
+        }
+
+        section h2 {
+            font-size: 21px;
+            color: #15243a;
+            margin-bottom: 13px;
+            letter-spacing: -0.3px;
+        }
+
+        section p {
+            font-size: 14.5px;
+            color: #536176;
+            margin-bottom: 12px;
+        }
+
+        section ul {
+            padding-left: 23px;
+            color: #536176;
+            font-size: 14.5px;
+            margin: 10px 0;
+        }
+
+        section li {
+            margin-bottom: 8px;
+        }
+
+        .highlight {
+            background: #f0f6ff;
+            border-left: 4px solid #4388e9;
+            border-radius: 5px;
+            padding: 18px 20px;
+            margin: 18px 0;
+        }
+
+        .highlight p {
+            margin: 0;
+        }
+
+        .contact-box {
+            background: #101827;
+            color: #ffffff;
+            border-radius: 12px;
+            padding: 28px;
+            margin-top: 20px;
+        }
+
+        .contact-box h2 {
+            color: #ffffff;
+        }
+
+        .contact-box p {
+            color: #c2cede;
+        }
+
+        .contact-box a {
+            color: #80b9ff;
+            font-weight: bold;
+        }
+
+        .footer {
+            background: #101827;
+            text-align: center;
+            padding: 35px 20px;
+            color: #aab8ca;
+            font-size: 13px;
+        }
+
+        .footer strong {
+            color: white;
+            font-size: 17px;
+            letter-spacing: 1px;
+        }
+
+        .footer p {
+            margin-top: 8px;
+        }
+
+        @media (max-width: 650px) {
+            .navbar {
+                padding: 18px 20px;
+            }
+
+            .brand {
+                font-size: 19px;
+            }
+
+            .hero {
+                padding: 60px 20px 70px;
+            }
+
+            .container {
+                padding: 0 12px;
+            }
+
+            .policy-card {
+                padding: 28px 20px;
+                border-radius: 12px;
+            }
+
+            .toc {
+                padding: 20px;
+            }
+
+            section h2 {
+                font-size: 19px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="https://rivorion.com/" class="brand">
+            RIVORION<span>.</span>
+        </a>
+
+        <a href="https://rivorion.com/" class="nav-link">
+            Back to Home
+        </a>
+    </header>
+
+    <div class="hero">
+        <div class="hero-label">YOUR PRIVACY MATTERS</div>
+        <h1>Privacy Policy</h1>
+        <p>
+            At Rivorion Technologies, we believe that trust begins
+            with transparency. Learn how we handle and protect
+            information when you use our website and digital products.
+        </p>
+    </div>
+
+    <main class="container">
+        <div class="policy-card">
+
+            <div class="updated">
+                Last Updated: December 20, 2026
+            </div>
+
+            <p class="intro">
+                Welcome to Rivorion Technologies. This Privacy Policy
+                explains how we collect, use, disclose and protect
+                information when you visit our website or interact
+                with applications, software and other digital products
+                developed or operated by us.
+                <br><br>
+                By using our website or products, you acknowledge
+                the practices described in this policy, subject to
+                applicable consent and legal requirements.
+            </p>
+
+            <div class="toc">
+                <h2>Contents</h2>
+                <ul>
+                    <li><a href="#about">About Rivorion Technologies</a></li>
+                    <li><a href="#information">Information We Collect</a></li>
+                    <li><a href="#usage">How We Use Information</a></li>
+                    <li><a href="#children">Children's Privacy</a></li>
+                    <li><a href="#advertising">Advertising and Third-Party Services</a></li>
+                    <li><a href="#sharing">Information Sharing</a></li>
+                    <li><a href="#security">Data Security</a></li>
+                    <li><a href="#retention">Data Retention</a></li>
+                    <li><a href="#rights">Your Privacy Rights</a></li>
+                    <li><a href="#external">External Links</a></li>
+                    <li><a href="#changes">Changes to This Policy</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <section id="about">
+                <h2>1. About Rivorion Technologies</h2>
+                <p>
+                    Rivorion Technologies is a technology initiative
+                    focused on developing digital products,
+                    educational applications and software experiences
+                    designed to make everyday activities simpler
+                    and more meaningful.
+                </p>
+                <p>
+                    This policy applies to our official website,
+                    applications and other digital services that
+                    link to or reference this Privacy Policy.
+                </p>
+            </section>
+
+            <section id="information">
+                <h2>2. Information We Collect</h2>
+                <p>
+                    Depending on which website or product you use,
+                    we may collect different types of information.
+                    The information collected depends on the
+                    features you access and the permissions you grant.
+                </p>
+
+                <p><strong>A. Information You Provide</strong></p>
+                <ul>
+                    <li>Name and contact details when you contact us.</li>
+                    <li>Email address and information included in your messages.</li>
+                    <li>Information voluntarily submitted through forms or feedback features.</li>
+                    <li>Information necessary to provide a requested service.</li>
+                </ul>
+
+                <p><strong>B. Automatically Collected Information</strong></p>
+                <p>
+                    Our website or products may collect certain
+                    technical information through hosting services,
+                    application platforms and integrated tools.
+                </p>
+                <ul>
+                    <li>Device type and operating system.</li>
+                    <li>Application version and technical diagnostics.</li>
+                    <li>IP address and general usage information, where applicable.</li>
+                    <li>Crash reports and performance information.</li>
+                    <li>Website access and server logs.</li>
+                </ul>
+
+                <p><strong>C. Application Information</strong></p>
+                <p>
+                    Some applications may process information
+                    related to application settings, learning
+                    activities, preferences and progress to
+                    provide their features.
+                </p>
+                <p>
+                    The specific information handled by each
+                    application depends on its functionality and
+                    the services integrated into it.
+                </p>
+            </section>
+
+            <section id="usage">
+                <h2>3. How We Use Information</h2>
+                <p>
+                    Information may be used for the following purposes:
+                </p>
+                <ul>
+                    <li>To develop and improve our digital products.</li>
+                    <li>To provide application features and requested services.</li>
+                    <li>To maintain application performance and reliability.</li>
+                    <li>To identify and resolve technical issues.</li>
+                    <li>To respond to questions, feedback and support requests.</li>
+                    <li>To maintain security and prevent misuse.</li>
+                    <li>To comply with applicable legal obligations.</li>
+                </ul>
+                <p>
+                    We do not use information for purposes
+                    unrelated to the services provided without
+                    an appropriate legal basis or required consent.
+                </p>
+            </section>
+
+            <section id="children">
+                <h2>4. Children's Privacy</h2>
+                <p>
+                    Some of our products, including educational
+                    applications, are designed for young children.
+                    We understand the importance of protecting
+                    children's privacy and providing a safe
+                    digital learning environment.
+                </p>
+
+                <div class="highlight">
+                    <p>
+                        We take children's privacy seriously.
+                        Our child-directed products are intended
+                        to follow applicable children's privacy
+                        requirements and platform policies.
+                    </p>
+                </div>
+
+                <p>
+                    For applications intended for children:
+                </p>
+                <ul>
+                    <li>
+                        We aim to limit information collection
+                        to what is necessary for the application's
+                        educational and functional purposes.
+                    </li>
+                    <li>
+                        Advertising and third-party integrations
+                        must be configured in accordance with
+                        applicable children's privacy requirements.
+                    </li>
+                    <li>
+                        We do not knowingly request children's
+                        personal contact information for unrelated
+                        marketing purposes.
+                    </li>
+                    <li>
+                        Parents or guardians may contact us with
+                        questions about information handled by
+                        our children's applications.
+                    </li>
+                </ul>
+
+                <p>
+                    Parents and guardians should review the
+                    privacy information associated with each
+                    application before allowing children to use it.
+                </p>
+
+                <p>
+                    If you believe that a child has provided
+                    personal information inappropriately, please
+                    contact us so we can investigate and take
+                    appropriate action.
+                </p>
+            </section>
+
+            <section id="advertising">
+                <h2>5. Advertising and Third-Party Services</h2>
+                <p>
+                    Some of our applications may display
+                    advertisements or use third-party services
+                    to support application functionality.
+                </p>
+
+                <p>
+                    These services may include:
+                </p>
+                <ul>
+                    <li>Google AdMob for advertising.</li>
+                    <li>Google Play services for application distribution and related functionality.</li>
+                    <li>Cloud hosting and content delivery services.</li>
+                    <li>Other analytics, diagnostics or technical service providers, where integrated.</li>
+                </ul>
+
+                <p>
+                    Third-party providers may process certain
+                    technical information in accordance with
+                    their own privacy policies and applicable
+                    legal requirements.
+                </p>
+
+                <p>
+                    For child-directed applications, advertising
+                    integrations are intended to use appropriate
+                    child-directed treatment and age-appropriate
+                    advertising settings where required.
+                </p>
+
+                <p>
+                    We do not control the independent privacy
+                    practices of third-party providers. We
+                    encourage users and parents to review
+                    their respective policies.
+                </p>
+
+                <p>
+                    Google Privacy Policy:
+                    <a href="https://policies.google.com/privacy"
+                       target="_blank" rel="noopener noreferrer">
+                        https://policies.google.com/privacy
+                    </a>
+                </p>
+            </section>
+
+            <section id="sharing">
+                <h2>6. Information Sharing</h2>
+                <p>
+                    We do not sell personal information as a
+                    standalone business activity.
+                </p>
+                <p>
+                    We may share limited information with:
+                </p>
+                <ul>
+                    <li>
+                        Service providers that help operate,
+                        maintain or improve our products.
+                    </li>
+                    <li>
+                        Advertising and technical partners
+                        where applicable.
+                    </li>
+                    <li>
+                        Legal authorities when disclosure is
+                        required by applicable law.
+                    </li>
+                    <li>
+                        Relevant parties in connection with a
+                        business restructuring or transfer,
+                        subject to applicable privacy protections.
+                    </li>
+                </ul>
+                <p>
+                    We expect service providers handling
+                    information on our behalf to use it only
+                    for authorized purposes and protect it
+                    appropriately.
+                </p>
+            </section>
+
+            <section id="security">
+                <h2>7. Data Security</h2>
+                <p>
+                    We take reasonable technical and
+                    organizational measures to protect
+                    information against unauthorized access,
+                    alteration, disclosure or destruction.
+                </p>
+                <p>
+                    However, no internet transmission or
+                    electronic storage method can be guaranteed
+                    to be completely secure. We continuously
+                    work to improve the security of our systems
+                    and services.
+                </p>
+            </section>
+
+            <section id="retention">
+                <h2>8. Data Retention</h2>
+                <p>
+                    We retain information only for as long as
+                    reasonably necessary to provide our services,
+                    fulfill legitimate operational purposes,
+                    resolve disputes and comply with legal
+                    obligations.
+                </p>
+                <p>
+                    Retention periods may vary depending on
+                    the type of information and the service
+                    involved.
+                </p>
+            </section>
+
+            <section id="rights">
+                <h2>9. Your Privacy Rights</h2>
+                <p>
+                    Depending on applicable laws, users may
+                    have certain rights regarding their
+                    personal information, including:
+                </p>
+                <ul>
+                    <li>Requesting access to personal information.</li>
+                    <li>Requesting correction of inaccurate information.</li>
+                    <li>Requesting deletion of personal information.</li>
+                    <li>Withdrawing consent where processing is based on consent.</li>
+                    <li>Raising concerns about how information is handled.</li>
+                </ul>
+                <p>
+                    Parents or legal guardians may also contact
+                    us regarding information associated with
+                    children's applications.
+                </p>
+                <p>
+                    Requests will be reviewed and handled
+                    according to applicable privacy laws.
+                </p>
+            </section>
+
+            <section id="external">
+                <h2>10. External Links</h2>
+                <p>
+                    Our website and applications may contain
+                    links to external websites, services or
+                    platforms.
+                </p>
+                <p>
+                    We are not responsible for the privacy
+                    practices, content or security of external
+                    websites. Visiting those websites is
+                    subject to their own privacy policies.
+                </p>
+            </section>
+
+            <section id="changes">
+                <h2>11. Changes to This Privacy Policy</h2>
+                <p>
+                    We may update this Privacy Policy from
+                    time to time to reflect changes in our
+                    products, services, legal requirements
+                    or privacy practices.
+                </p>
+                <p>
+                    Updated versions will be published on
+                    this page with a revised Last Updated date.
+                    We encourage users to review this page
+                    periodically.
+                </p>
+            </section>
+
+            <section id="contact">
+                <h2>12. Contact Us</h2>
+                <p>
+                    If you have questions, concerns or requests
+                    regarding this Privacy Policy or the way
+                    we handle information, please contact us.
+                </p>
+
+                <div class="contact-box">
+                    <h2>Rivorion Technologies</h2>
+                    <p>
+                        We value your privacy and are happy
+                        to help with privacy-related questions.
+                    </p>
+                    <p>
+                        Website:
+                        <a href="https://rivorion.com/">
+                            www.rivorion.com
+                        </a>
+                    </p>
+                    <p>
+                        Email:
+                        <a href="mailto:REPLACE_WITH_COMPANY_EMAIL">
+                            REPLACE_WITH_COMPANY_EMAIL
+                        </a>
+                    </p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <strong>RIVORION<span style="color:#65a8ff;">.</span></strong>
+        <p>Building digital products for a better tomorrow.</p>
+        <p>
+            © 2026 Rivorion Technologies. All rights reserved.
+        </p>
+        <p>
+            <a href="https://rivorion.com/">Home</a>
+            &nbsp; | &nbsp;
+            <a href="#contact">Contact</a>
+        </p>
+    </footer>
+
+</body>
+</html>
